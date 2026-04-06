@@ -1,0 +1,154 @@
+ body {
+            background-color: #3c5947;
+            font-family: 'popins';
+            margin: 0;
+            overflow: hidden;
+        }
+
+         .card {
+            background: #f2f1ec;
+            border-radius: 20px;
+            height: calc(100% - 40px);
+            width: calc(98% - 40px);
+            margin: 40px;
+            border-bottom: 20px solid #f2f1ec;
+
+
+        } 
+
+
+        .navi {
+            width: 35%;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            font-size: medium;
+        }
+
+        #logo {
+            padding: 10px;
+            font-weight: bold;
+            color: rgb(18, 17, 17);
+            margin-left: 35px;
+
+        }
+
+        .menu {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            letter-spacing: 1px;
+            padding: 0;
+            margin: 0;
+            font-size: xx-small;
+
+
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: #615252;
+
+        }
+
+        .left {
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+         #card2 {
+            width: 45%;
+            height: 600px;
+            background-color: #566b47;
+            border-radius: 20px 20px 0 0;
+            position: relative;
+            align-items: first baseline;
+                background-image: url(Gemini_Generated_Image_7i8vu97i8vu97i8v.png); /* your image */
+        background-size: cover;
+        background-position: center;
+        } 
+
+
+
+        #card2 img {
+            width: 200%;
+            background: transparent;
+            position: absolute;
+            bottom: 15px;
+            left: -240px;
+            transform: translateY(110px);
+            pointer-events: none;
+
+        } 
+
+        .right {
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 500px;
+            /* background-color: rgb(9, 56, 71);    */
+        }
+
+        .main {
+            display: flex;
+            height: 100%;
+        }
+
+        h1 {
+            font-size: 45px;
+            font-weight: 700;
+            background: linear-gradient(90deg, #a7969f, #605141);
+            -webkit-background-clip:text;
+            -webkit-text-fill-color:transparent;
+            margin-bottom: 5px;
+
+        }
+
+        h3 {
+            font-size: 20px;
+            font-weight: normal;
+            color: #9a8f7a;
+            margin-top: 0px;
+
+        }
+
+        .herb {
+            display: inline-block;
+            background: 
+             #315241;
+            color:#a2b7aa;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+        .right p{
+
+            font-size: 16px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        .stats{
+            display: flex;
+            margin-top: 40px;
+            justify-content: space-between;
+        }
+
+        .stats-item{
+            flex: 1;
+            text-align: center;
+        }
+
+        .stat-item h2{
+            font: 18px;
+            color: #333;
+        }
+        .stat-item span{
+            font-size: 15px;
+            color: #888;
+            display: block;
+        }
